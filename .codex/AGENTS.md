@@ -44,7 +44,7 @@ When the user's task matches a skill's purpose, **read the skill file before res
 ### Rules
 
 1. **Check before answering.** If a skill applies, read it before drafting your response.
-2. **Process skills first.** When several apply, run the process skill (debugging, TDD, brainstorming) before any implementation skill.
+2. **Process skills first.** When several apply, run the process skill (debugging, TDD) before any implementation skill.
 3. **Follow exactly.** Skills are workflows, not suggestions. Don't skip verification steps.
 4. **Surface assumptions.** Before non-trivial work, list the assumptions you're making and ask for correction.
 5. **Verify, don't assume.** A task is complete only when verification (passing tests, build output, runtime data) confirms it.

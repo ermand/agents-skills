@@ -2,7 +2,7 @@
 description: Run TDD workflow — write failing tests, implement, verify. For bugs, use the Prove-It pattern.
 ---
 
-Read and follow `~/.codex/skills/test-driven-development/SKILL.md`.
+Read and follow `~/.agents/skills/tdd/SKILL.md`.
 
 For new features:
 
