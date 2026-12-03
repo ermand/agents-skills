@@ -2,7 +2,7 @@
 description: Implement the next task incrementally — build, test, verify, commit
 ---
 
-Read and follow `~/.codex/skills/incremental-implementation/SKILL.md` together with `~/.codex/skills/test-driven-development/SKILL.md`.
+Read and follow `~/.codex/skills/incremental-implementation/SKILL.md` together with `~/.agents/skills/tdd/SKILL.md`.
 
 Pick the next pending task from the plan. For each task:
 

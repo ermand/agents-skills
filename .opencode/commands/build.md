@@ -2,7 +2,7 @@
 description: Implement the next task incrementally — build, test, verify, commit
 ---
 
-Invoke the incremental-implementation skill alongside test-driven-development.
+Invoke the incremental-implementation skill alongside tdd.
 
 Pick the next pending task from the plan. For each task:
 
