@@ -36,8 +36,8 @@ When the user's task matches a skill's purpose, **read the skill file before res
 | Deprecation / migration | `~/.codex/skills/deprecation-and-migration/SKILL.md` |
 | Pre-launch checklist | `~/.codex/skills/shipping-and-launch/SKILL.md` |
 | Documenting a codebase | `~/.codex/skills/analysing-codebase/SKILL.md` |
-| Writing a PRD | `~/.codex/skills/write-a-prd/SKILL.md` |
-| PRD → issues | `~/.codex/skills/prd-to-issues/SKILL.md` |
+| Writing a spec from a conversation | `~/.agents/skills/to-spec/SKILL.md` |
+| Spec → tickets | `~/.agents/skills/to-tickets/SKILL.md` |
 | Triaging issues | `~/.codex/skills/triage/SKILL.md` |
 | Writing or editing any prose | `~/.codex/skills/unslop/SKILL.md` |
 
