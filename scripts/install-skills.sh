@@ -15,9 +15,9 @@ add typesafe-ai/skills typesafe-ai
 add vercel-labs/agent-skills vercel-react-native-skills
 add ermand/agents-skills pok-code-review unslop browser-testing-with-devtools
 
-# Codex/Claude workflow skills from dotfiles (symlinked so edits stay in the repo)
+# Codex/Claude workflow skill from dotfiles (symlinked so edits stay in the repo)
 [ -d ~/Code/dotfiles ] || git clone git@github.com:ermand/dotfiles.git ~/Code/dotfiles
-for s in claude-code-review interview pr-open test; do
+for s in claude-code-review; do
   ln -sfn ~/Code/dotfiles/codex/skills/$s ~/.agents/skills/$s
   mkdir -p ~/.claude/skills && ln -sfn ../../.agents/skills/$s ~/.claude/skills/$s
 done
